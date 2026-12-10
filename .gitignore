@@ -221,3 +221,78 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =====================================================================
+# estudos-ia — itens exigidos pelos tópicos 00–17 (projeto/estudo_componentes_IA.md)
+# =====================================================================
+
+# Segredos e configuração local (Tópicos 00, 02, 11, 14, 15)
+.env.*
+!.env.example
+# no front (Vite) estes arquivos só têm VITE_API_URL, sem segredo
+!**/frontend/.env.development
+!**/frontend/.env.production
+*.pem
+*.key
+*.crt
+*.p12
+.pypirc
+
+# Pastas legítimas de código que o template Python acima ignoraria (ex.: src/lib no React)
+!**/src/lib/
+
+# Node / front-end (Tópicos 00, 12, 13)
+node_modules/
+.vite/
+frontend/build/
+playwright-report/
+test-results/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# Modelos, caches e vetores (Tópicos 05, 07, 08)
+.hf-cache/
+hf-cache/
+models/
+*.gguf
+*.safetensors
+*.bin
+chroma_db/
+vectorstore/
+*.faiss
+
+# Dados, uploads e logs (Tópicos 08, 10, 14)
+uploads/
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# Backups e dumps de banco (Tópicos 10, 15) — as migrações V*.sql continuam versionadas
+backups/
+*.sql.gz
+*.dump
+backup_*.sql
+
+# Arquivos locais das ferramentas de IA (Tópicos 01–04, 16)
+.claude/settings.local.json
+CLAUDE.local.md
+AGENTS.local.md
+.copilot/*.local.*
+.codex/auth.json
+
+# Deploy (Tópico 15)
+*.retry
+.terraform/
+*.tfstate*
+kubeconfig*
+deploy/secrets/
+docker-compose.override.yml
+
+# Sistema operacional / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
