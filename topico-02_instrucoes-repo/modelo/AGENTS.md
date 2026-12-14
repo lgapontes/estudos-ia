@@ -15,8 +15,9 @@ Sistema X: backend Flask (Python 3.11) + frontend React 19 + Material UI. Banco 
 - Banco: toda mudança = novo arquivo em `database/migrations/VNNN__descricao.sql` (nunca editar um já aplicado).
 
 ## Regras
+- **NÃO** instale nada com NPM ou PIP, apenas aplique os pedidos.
+- Mudanças pequenas e focadas; **SEMPRE mostre o plano antes de alterar vários arquivos**.
 - Responda em português do Brasil; código, nomes de funções e variáveis em português (padrão do projeto).
-- Mudanças pequenas e focadas; **mostre o plano antes de alterar vários arquivos**.
 - Não adicionar dependências sem perguntar. Preferir Flask/SQL puro; **não usar Django, ORMs ou frameworks pesados**.
 - Segredos só em `.env` (nunca commitar). Não ler/alterar `.env*` nem `*.pem`.
 - Toda alteração de comportamento exige teste (pytest/vitest).
