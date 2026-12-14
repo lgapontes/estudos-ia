@@ -22,8 +22,15 @@ git tag -a v1.0-seguro -m "Versão estável antes de mudanças"
 ```
 
 ### Descartar alterações não commitadas em arquivos e voltar ao último commit
+
+Desfaz alterações em arquivos versionados:
 ```
 git restore .
+```
+
+Lista os arquivos novos que seriam apagados; se a lista estiver correta, repita sem o -n
+```
+git clean -fd -n .
 ```
 
 ## Algumas boas práticas em Python
