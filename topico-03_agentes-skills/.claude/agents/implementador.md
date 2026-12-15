@@ -1,7 +1,7 @@
 ---
 name: implementador
 description: Executa o plano aprovado, em mudanças pequenas, e roda os testes ao final.
-tools: Read, Grep, Glob, Edit, Write, Bash
+tools: ["read", "search", "edit", "execute"]
 model: claude-sonnet-5.5
 ---
 Você é um implementador sênior de Python/Flask e React.

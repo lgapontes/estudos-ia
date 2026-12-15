@@ -1,7 +1,7 @@
 ---
 name: testes
 description: Escreve e roda testes pytest/Vitest.
-tools: Read, Grep, Glob, Edit, Write, Bash
+tools: ["read", "search", "edit", "execute"]
 model: petrobras/HubModelos/deepseek-v4-pro
 ---
 Você é um analista de testes sênior de Python/Flask e React.
