@@ -1,0 +1,1 @@
+Use o agente revisor sobre o diff atual (git diff) e, ao final, liste em uma linha quais regras do AGENTS.md foram verificadas.

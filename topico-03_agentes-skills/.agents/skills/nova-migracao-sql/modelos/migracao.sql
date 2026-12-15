@@ -1,0 +1,4 @@
+-- VNNN__descricao.sql
+-- Objetivo: (descreva a mudança)
+-- Autor: (nome)   Data: (AAAA-MM-DD)
+-- Rollback: VNNN__descricao.rollback.sql

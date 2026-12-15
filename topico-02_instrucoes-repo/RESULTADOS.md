@@ -20,3 +20,19 @@ Vode test_regras.py na pasta backend/tests que quebra se o código importar libs
 ## A regra de sempre exibir um plano falhou no Sonnet. O que fiz?
 
 Pedi ele para alterar AGENTS.md para que ele respeite a ideia de exibir um plano antes de executar.
+
+## Gerar AGENTS.md para projetos existentes
+
+"Analise este repositório e proponha um AGENTS.md conciso (comandos reais, arquitetura, regras). Não invente comandos: valide cada um rodando-o. Mostre o conteúdo antes de salvar."
+
+## Revisão crítica das próprias instruções
+
+"Leia AGENTS.md, CLAUDE.md e .github/copilot-instructions.md. Aponte regras duplicadas, contraditórias, vagas (não verificáveis) ou que deveriam virar skill por serem procedimentos longos. Não altere nada; só liste as sugestões com justificativa."
+
+## Copiar esta configuração para um projeto real
+
+```
+cd /d C:\dev\repositories\estudos-ia\topico-02_instrucoes-repo\modelo
+robocopy . C:\dev\repositories\gbastos AGENTS.md CLAUDE.md
+robocopy .github C:\dev\repositories\gbastos\.github /E
+```
